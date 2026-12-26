@@ -80,6 +80,8 @@ Invoke-Step 'winget' {
 Invoke-Step 'Google Chrome'    { Install-WingetPackage 'Google Chrome' 'Google.Chrome' }
 Invoke-Step 'PowerShell 7'     { Install-WingetPackage 'PowerShell 7' 'Microsoft.PowerShell' }
 Invoke-Step 'Windows Terminal' { Install-WingetPackage 'Windows Terminal' 'Microsoft.WindowsTerminal' }
+Invoke-Step 'PowerToys'        { Install-WingetPackage 'PowerToys' 'Microsoft.PowerToys' }
+Invoke-Step 'Paint.NET'        { Install-WingetPackage 'Paint.NET' 'dotPDN.PaintDotNet' }
 
 Invoke-Step 'Quick Assist' {
     if (Get-AppxPackage -Name MicrosoftCorporationII.QuickAssist) {
